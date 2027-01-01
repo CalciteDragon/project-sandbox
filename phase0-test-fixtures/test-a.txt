@@ -1,0 +1,1 @@
+Synthetic Phase 0 Test 4 fixture A: missing-check and freshness gates.
