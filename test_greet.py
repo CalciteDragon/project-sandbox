@@ -6,6 +6,9 @@ class GreetTests(unittest.TestCase):
     def test_greets_by_name(self):
         self.assertEqual(greet("Sam"), "Hi, Sam!")
 
+    def test_trims_surrounding_whitespace(self):
+        self.assertEqual(greet("  Sam  "), "Hi, Sam!")
+
 
 if __name__ == "__main__":
     unittest.main()
